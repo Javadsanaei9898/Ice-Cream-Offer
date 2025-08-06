@@ -54,7 +54,7 @@ else:
 total_price = price1 + price2 + price3    
 
 if total_price >= 30:
-    total_price *= 0.85
+    total_price * 0.85
     print("You Got Offer And Your bill is", total_price, "$")
 else:
     print("Your bill is", total_price, "$")
